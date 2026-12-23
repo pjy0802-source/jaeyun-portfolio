@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>박재윤 포트폴리오</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="./js/main.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <nav aria-label="주 메뉴">
+            <a class="site-name" href="#hero">박재윤</a>
+
+            <button type="button" id="menu-toggle" aria-controls="nav-links" aria-expanded="false">
+                ☰ 메뉴
+            </button>
+
+            <div id="nav-links" class="nav-links">
+                <a href="#about">자기소개</a>
+                <a href="#skills">기술</a>
+                <a href="#projects">프로젝트</a>
+                <a href="#contact">문의</a>
+            </div>
+
+            <button type="button" id="theme-toggle">다크 모드 켜기</button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero">
+            <h1>안녕하세요, 박재윤입니다.</h1>
+            <p>HTML, CSS, JavaScript로 저를 소개하는 웹페이지를 만들고 있습니다.</p>
+            <a class="action-link" href="#projects">프로젝트 보기</a>
+            <a class="action-link" href="#contact">문의하기</a>
+        </section>
+
+        <section id="about">
+            <h2>자기소개</h2>
+            <img src="./images/profile.png" alt="박재윤 프로필 사진" width="200">
+            <p>사업에서 마주치는 문제를 웹과 AI로 해결하는 방법을 배우고 있습니다.</p>
+        </section>
+        <section id="skills">
+            <h2>기술</h2>
+            <ul>
+                <li>HTML, CSS, JavaScript 학습 중</li>
+                <li>Python으로 Mini NPU 시뮬레이터 제작</li>
+                <li>Git과 GitHub로 프로젝트 관리</li>
+            </ul>
+        </section>
+        <section id="projects">
+            <h2>프로젝트</h2>
+            <p id="project-status" role="status">프로젝트를 불러오는 중…</p>
+            <button type="button" id="project-retry" hidden>다시 시도</button>
+            <div id="project-list" class="project-grid"></div>
+        </section>
+        <section id="contact">
+            <h2>문의</h2>
+            <form id="contact-form">
+                <p>
+                    <label for="name">이름</label>
+                    <input id="name" name="name" type="text" required aria-describedby="name-error">
+                    <span id="name-error" class="form-error"></span>
+                </p>
+
+                <p>
+                    <label for="email">이메일</label>
+                    <input id="email" name="email" type="email" required aria-describedby="email-error">
+                    <span id="email-error" class="form-error"></span>
+                </p>
+
+                <p>
+                    <label for="message">메시지</label>
+                    <textarea id="message" name="message" rows="4" required aria-describedby="message-error"></textarea>
+                    <span id="message-error" class="form-error"></span>
+                </p>
+
+                <button type="submit">제출</button>
+                <p id="form-status" role="status"></p>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>© 2026 박재윤</p>
+        <a href="https://github.com/pjy0802-source">GitHub</a>
+    </footer>
+    <button type="button" id="scroll-top" hidden>↑ 맨 위로</button>
+</body>
+
+</html>
