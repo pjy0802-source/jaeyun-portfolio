@@ -95,3 +95,13 @@ HTML, CSS, JavaScript로 만드는 자기소개 웹사이트입니다.
 - 확인 환경: Chrome, Live Server, 모바일 너비 390px.
 - 확인한 결과: 모바일 메뉴, 다크 모드 저장, 스크롤 버튼, 문의 폼 검사, GitHub 저장소 카드가 동작했다.
 - 다음 작업: 데스크톱·모바일·다크 모드 화면을 캡처하고 GitHub Pages에 배포한다.
+## 스크린샷
+
+### 데스크톱
+![밝은 모드의 데스크톱 화면](./screenshots/desktop.png)
+
+### 모바일
+![햄버거 메뉴를 연 모바일 화면](./screenshots/mobile.png)
+
+### 다크 모드
+![다크 모드가 적용된 화면](./screenshots/dark-mode.png)
