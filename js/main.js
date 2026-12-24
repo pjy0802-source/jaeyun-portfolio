@@ -25,9 +25,7 @@ themeButton.addEventListener("click", () => {
 });
 
 renderTheme();
-});
 
-renderTheme();
 const menuButton = document.querySelector("#menu-toggle");
 const navLinks = document.querySelector("#nav-links");
 
